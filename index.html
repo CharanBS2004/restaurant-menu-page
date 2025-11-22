@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'poppins', sans-serif;
+        }
+
+        .main-cont h1, .main-cont p{
+            text-align: center;
+
+        }
+
+        .main-cont h1 span {
+            color: blue;
+
+        }
+
+        .sub-headers {
+            border-bottom: 2px solid orange;
+        }
+
+        .item-menu {
+            padding: 0 1em;
+        }
+
+        
+        li {
+            list-style: none;
+            list-style-position: inside;
+        }
+
+        .item-menu img {
+            height: 150px;
+            width: 150px;
+            object-fit: cover;
+            border-radius: 1em;
+        }
+        
+        .price {
+            align-self: flex-end;
+            justify-self: end;
+            color: blue;
+            font-weight: bold;
+        }
+        
+        .sub-item {
+            display: flex;
+            gap: 2em;
+            overflow-x: scroll;
+            scrollbar-width: none;
+            padding: 0 1em;
+            margin-bottom: 2em;
+            
+        }
+        
+        .sub-item div * {
+            margin: 0;
+            
+        }
+        .sub-item div {
+            display: flex;
+            flex-direction: column;
+            max-width: 200px;
+            justify-content: space-between;
+            align-items: center;
+            text-align: center;
+            padding: 1em;
+            gap: 0.5em;
+            border-radius: 1em;
+            flex: 1;
+            flex-shrink: 0;
+            min-width: 200px;
+            scroll-behavior: smooth;
+            border: 1px solid orange;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-cont">
+        <h1>Welcome to <span>CDVY Restaurant</span></h1>
+        <p>Serving handcrafted pizzas and burgers made with fresh ingredients, bold flavors, and pure quality.</p>
+        <div class="item-menu">
+            <ul>
+                <li>
+                    <h2 class="sub-headers">PIZZA</h2>
+                    <ul class="sub-item">
+                        <li>
+
+                            <div>
+                                <img src="./Resources/Margherit.jpg" alt="">
+                                <h4>Margherit</h4>
+                                <p class="price"> &#8377;299.90</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <img src="./Resources/Farmhouse.jpg" alt="">
+                                <h4>Farm House</h4>
+                                <p class="price"> &#8377;299.50</p>
+                            </div>
+                        </li>
+                        <div>
+                            <img src="./Resources/IndianTandooriPaneer.jpg" alt="">
+                            <h4>Indian Tandoori Paneer</h4>
+                            <p class="price"> &#8377;399.90</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/Mexican_Green_Wave.jpg" alt="">
+                            <h4>Mexican Green Wave</h4>
+                            <p class="price"> &#8377;359.80</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/Peppy_Paneer.jpg" alt="">
+                            <h4>Peppy Panner</h4>
+                            <p class="price"> &#8377;359.00</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/Veg_Extravaganz.jpg" alt="">
+                            <h4>Veg Extravaganz</h4>
+                            <p class="price"> &#8377;389.90</p>
+                        </div>
+                    </ul>
+                </li>
+                 <li>
+                    <h2 class="sub-headers">BURGER</h2>
+                    <ul class="sub-item">
+                        <li>
+                            <div>
+                                <img src="./Resources/bbq-burger.webp" alt="">
+                                <h4>Margherit</h4>
+                                <p class="price"> &#8377;299.90</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <img src="./Resources/cheese-burger.webp" alt="">
+                                <h4>Farm House</h4>
+                                <p class="price"> &#8377;299.50</p>
+                            </div>
+                        </li>
+                        <div>
+                            <img src="./Resources/classic-burger.webp" alt="">
+                            <h4>Indian Tandoori Paneer</h4>
+                            <p class="price"> &#8377;399.90</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/spicy-burger.webp" alt="">
+                            <h4>Mexican Green Wave</h4>
+                            <p class="price"> &#8377;359.80</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/veggie-burger.webp" alt="">
+                            <h4>Peppy Panner</h4>
+                            <p class="price"> &#8377;359.00</p>
+                        </div>
+                        <div>
+                            <img src="./Resources/jain-burgers.webp" alt="">
+                            <h4>Jain Burgers</h4>
+                            <p class="price"> &#8377;359.00</p>
+                        </div>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+
+</html>
